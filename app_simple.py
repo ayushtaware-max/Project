@@ -321,7 +321,7 @@ def get_dashboard():
 # Serve frontend
 @app.route('/')
 def index():
-    return send_from_directory('static', 'index.html')
+    return send_from_directory('.', 'index.html')
 
 if __name__ == '__main__':
     print("🚀 Server running on http://localhost:5000")
