@@ -326,4 +326,9 @@ def index():
 if __name__ == '__main__':
     print("🚀 Server running on http://localhost:5000")
     print("📝 Demo Login: sarah@consultpro.com / demo123")
-    app.run(debug=True, port=5000)
+    import os
+
+    app.run(
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 5000)),
+    )
